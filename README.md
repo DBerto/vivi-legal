@@ -1,7 +1,12 @@
 # Documentos legais da Vivi
 
-Páginas públicas da [Política de Privacidade](https://dberto.github.io/vivi-legal/privacidade/) e dos [Termos de Utilização](https://dberto.github.io/vivi-legal/termos/) da app Vivi.
+O domínio canónico é [https://heyvivi.web.app](https://heyvivi.web.app).
 
-Os textos são gerados a partir de `docs/legal/politica-de-privacidade.md` e `docs/legal/termos.md` no repositório privado da app (`DBerto/fui-e-gostei`, commit `b6a7cdf`, 9 de dezembro de 2026). A fonte canónica continua a ser esse repositório; este site é a cópia pública servida pelo GitHub Pages.
+Este repositório (GitHub Pages em `https://dberto.github.io/vivi-legal/`) já não serve os textos legais: as páginas só redirecionam para o domínio canónico.
+
+- `/` → [https://heyvivi.web.app/](https://heyvivi.web.app/)
+- `/privacidade/` → [https://heyvivi.web.app/privacidade/](https://heyvivi.web.app/privacidade/)
+- `/termos/` → [https://heyvivi.web.app/termos/](https://heyvivi.web.app/termos/)
+- `/suporte/` → [https://heyvivi.web.app/suporte/](https://heyvivi.web.app/suporte/)
 
 Contacto: [david.berto@hotmail.com](mailto:david.berto@hotmail.com).
